@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6u0035/v1
+canonical_location: https://kanripo.org/bkk/KR6u0035/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 妙法蓮華經馬明菩薩品第三十
+  identifiers:
+    alt_id:
+    - T85n2899
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2899.xml
+    old_id: T85n2899
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0035_000.yaml, hash: 'sha256:85baea03ba4a0bb15952ca9df0fd3db136d1b4cf08f484dfa1018f2f5914991b'}
+  - {seq: 1, filename: KR6u0035_001.yaml, hash: 'sha256:7286b2d0f7a03a9386d6a5f109c8ed92ceaa6b4acd0d2a2ca1575ac7be672464'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6u0035_001.markers.yaml, hash: 'sha256:ecb17bee425d7ceb21697cffa671e82c5e6828c71d93dd3aae9c8b16f1838ece'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0035_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7950
+  label: 妙法蓮華經馬明菩薩品第三十
+  type: juan
+  level: 1
+hash: sha256:34cb508298e75420bc09b3fd0b53b1a213a0fb7c0cd8db5ed8bd386460d99d9e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

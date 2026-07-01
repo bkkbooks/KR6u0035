@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6u0035/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0035/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 妙法蓮華經馬明菩薩品第三十
+  identifiers:
+    krp: KR6u0035
+    cbeta: T85n2899
+    cbeta_old_id: T85n2899
+    authorityid: CA0004912
+    json_key: T2899
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2899.xml
+    old_id: T85n2899
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0035_000-T.yaml, hash: 'sha256:85baea03ba4a0bb15952ca9df0fd3db136d1b4cf08f484dfa1018f2f5914991b'}
+  - {seq: 1, filename: KR6u0035_001-T.yaml, hash: 'sha256:dee6ab5ea8b54a49acfcf38d32183e6d4623ec48757282a5a8ced35fa93022ce'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0035_000-T.markers.yaml, hash: 'sha256:8943e66dc2a728f01db71e8913d13b00554766a559d13a8bae09eb19ced57729'}
+  - {seq: 1, role: markers, filename: assets/KR6u0035_001-T.markers.yaml, hash: 'sha256:f77a340126b65b16a3ec9e74a80d2e83d3e736d07097dafc122be1fe61633923'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0035_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7950
+  label: 妙法蓮華經馬明菩薩品第三十
+  type: juan
+  level: 1
+hash: sha256:5406bf3256b8657d94f8ed732c2ac3b45f366449d2372bdee184b250fef6e679
