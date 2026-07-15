@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6u0035/v1
 canonical_location: https://kanripo.org/bkk/KR6u0035/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 妙法蓮華經馬明菩薩品第三十
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0035_000.yaml, hash: 'sha256:85baea03ba4a0bb15952ca9df0fd3db136d1b4cf08f484dfa1018f2f5914991b'}
-  - {seq: 1, filename: KR6u0035_001.yaml, hash: 'sha256:dee6ab5ea8b54a49acfcf38d32183e6d4623ec48757282a5a8ced35fa93022ce'}
+  - {seq: 1, filename: KR6u0035_001.yaml, hash: 'sha256:1baa0b7fa4e016040c5f18d9d79d1bc738c7c5d46870f50901f3a7809eab020e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6u0035_000.markers.yaml, hash: 'sha256:3dcef51327afbb7f74a79a05af6162f53a8d4f6bb7076df7b08153239c252e8e'}
-  - {seq: 1, role: markers, filename: assets/KR6u0035_001.markers.yaml, hash: 'sha256:5fd7907adafe0b41e95d84414a7d84a7e7148b4acab85520d4985b167a954fc8'}
+  - {seq: 1, role: markers, filename: assets/KR6u0035_001.markers.yaml, hash: 'sha256:f98a6e3b1df44eb982103486577d9c4228c9601a8c1ddb2e86983158b4a9b5d9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 妙法蓮華經馬明菩薩品第三十
   type: juan
   level: 1
-hash: sha256:5af04d678dfde9d3a4de5232868d942af684a79c4010f131969b16bb7b241336
+hash: sha256:4d1b0c1d15b142f2d1fedd71990a77efa66172e111b740ad8f2b9f07956024e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
